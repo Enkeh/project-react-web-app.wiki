@@ -1,1 +1,1 @@
-![Also found in src/images/Design.png](https://imgur.com/bYeQLMB)
+![Also found in src/images/Design.png](https://i.imgur.com/bYeQLMB.png)
