@@ -1,1 +1,1 @@
-![image](src/project/images/diagram.png)
+![Also found in src/images/Design.png](https://imgur.com/bYeQLMB)
